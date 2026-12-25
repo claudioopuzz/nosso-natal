@@ -1,5 +1,5 @@
 // Guarda o jogo no celular para abrir sem internet.
-const CACHE = "nosso-natal-19";
+const CACHE = "nosso-natal-20";
 const FILES = ["./", "index.html", "manifest.json", "icon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting()));
